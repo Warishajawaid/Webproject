@@ -1,0 +1,58 @@
+body {
+  font-family: serif;
+}
+.navbar-brand{
+  letter-spacing: 4px;
+}
+/* Hero Section */
+.hero {
+  background: url("https://images.pexels.com/photos/31707005/pexels-photo-31707005.jpeg") center/cover;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  color: #000;
+}
+.hero-text h5{
+  color: #a09898;
+}
+
+.hero-text h2 {
+   background: linear-gradient(to right, #a39f9f, #fab3b3);
+  -webkit-background-clip : text;
+  -webkit-text-fill-color: transparent;
+}
+.categories .active {
+  border-bottom: 2px solid black;
+}
+/* Product Cards */
+.product-card {
+  transition: 0.3s;
+}
+
+.product-card img {
+  height: 250px;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+/* Banner */
+.banner {
+  height: 350px;
+  background: url("https://images.pexels.com/photos/954405/pexels-photo-954405.jpeg") center/cover;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .hero{
+    height: 60vh;
+    padding : 20px;
+  }
+  .navbar-brand{
+    letter-spacing: 2px;
+  }
+  .product-card img{
+height: 180px;}
+  }

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The perfume spot</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="Webproject.css">
+</head>
+<body>
+
+<!-- 🔹 Navbar -->
+     <nav class="navbar navbar-expand-lg bg-white shadow-sm px-3">
+
+  <!-- Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+              <span class="navbar-toggler-icon"></span>
+      </button>
+  <!-- Brand Center -->
+          <a class="navbar-brand text mx-auto fw-bold text-center fs-6 fs-lg-2 " href="#">
+    THE PERFUME SPOT
+      </a>
+
+  <!-- Menu -->
+  <div class="collapse navbar-collapse mt-3 mt-lg-0" id="navbarContent">
+    <!-- Links -->
+    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-center">
+      <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Shop</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Collections</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+    </ul>
+    <!-- Search -->
+       <form class="d-flex justify-content-center d-lg-block">
+            <input class="form-control w-100 px-5" type="search" placeholder="Search">
+           </form>
+  </div>
+</nav>
+
+<!-- 🔹 Hero Section -->
+<section class="hero d-flex align-items-center">
+  <div class="hero-text">
+    <h5 class="text-secondary small"><b>Shop / Gifts for Her</b></h5>
+    <h2 class="fw-semibold fs-3 fs-md-1">Luxury in Every Drop</h2>
+  </div>
+</section>
+
+<!-- 🔹 Categories -->
+<div class="container mt-4 categories">
+  <div class="row text-center align-items-center g-2">
+    <div class="col-12 col-lg-3">
+     <button type="button" class="btn btn-dark fw-bold text-white active w-100" >ALL PERFUMES</button> 
+     </div>
+     <div class="col-6 col-lg-2">
+     <button type="button" class="btn btn-light w-100"> WOMEN'S</button>
+     </div>
+     <div class="col-6 col-lg-2">
+     <button type="button" class="btn btn-light w-100">UNISEX</button>
+     </div>
+     <div class="col-6 col-lg-2">
+     <button type="button" class="btn btn-light w-100">BATH & BODY</button>
+     </div>
+    <div class="col-6 dropdown col-lg-3">
+    <Button type="button" class="btn btn-light w-100 dropdown-toggle" type="button" data-bs-toggle="dropdown">
+    <i class="fa-solid fa-sliders"></i> Filters
+    </Button>
+    <ul class="dropdown-menu w-100 p-3">
+         <li><strong>Category</strong></li>
+         <li><input type="checkbox">Men</li>
+         <li><input type="checkbox">Women</li>
+          <li><input type="checkbox">Unisex</li>
+       <hr>
+           <li><strong>Price</strong></li>
+           <li><input type="checkbox">Under $50</li>
+           <li><input type="checkbox">Under $150</li>
+           <li><input type="checkbox">Under $200</li>
+    </ul>
+         </div>
+         </div>
+  </div>
+
+  <!-- 🔹 Products -->
+  <div class="row mt-4 g-4">
+
+    <!-- Product -->
+    <div class="col-lg-3 col-md-6">
+      <div class="card product-card">
+        <img src="https://images.unsplash.com/photo-1759793499819-bf60128a54b4?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" loading="eager">
+        <div class="card-body text-center">
+          <h5>Ashes of Moonlight</h5>
+          <span><b>$139.00</b></span>
+        </div>
+        <div class="cart-btn">
+           <button class="btn btn-dark mb-3 ms-auto d-flex">
+          <span>Add to Cart</span>
+         </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+      <div class="card product-card">
+        <img src="https://plus.unsplash.com/premium_photo-1760377691842-d7ff10009516?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" loading="eager">
+        <div class="card-body text-center">
+          <h5>Midnight Elixir</h5>
+          <span><b>$264.00</b></span>
+        </div>
+        <div class="cart-btn">
+           <button class="btn btn-dark mb-3 ms-auto d-flex">
+          <span>Add to Cart</span>
+         </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+      <div class="card product-card">
+        <img src="https://plus.unsplash.com/premium_photo-1738860331028-9103e025522d?q=80&w=417&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" loading="eager">
+        <div class="card-body text-center">
+          <h5>Memoire Sauvage</h5>
+          <span><b>$124.00</b></span>
+        </div>
+        <div class="cart-btn">
+           <button class="btn btn-dark mb-3 ms-auto d-flex">
+          <span>Add to Cart</span>
+         </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+      <div class="card product-card">
+        <img src="https://images.unsplash.com/photo-1605463967516-b73a52062ab0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" loading="eager">
+        <div class="card-body text-center">
+          <h5>Aura X Scentiva</h5>
+          <span><b>$89.00</b></span>
+        </div>
+        <div class="cart-btn">
+           <button class="btn btn-dark mb-3 ms-auto d-flex">
+          <span>Add to Cart</span>
+         </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- 🔹 Big Banner -->
+<section class="banner mt-5">
+  <div class="container-fluid p-0">
+<div class="position-relative col-12 col-md-6">
+  <div class="banner-2 p-3">
+<h2 class="fw-bold display-6 fs-4 fs-md-2 text-black">Discover Your Signature Scent</h2>
+<p class="mt-2 mt-md-3 small fs-md-5 text-black">At The Perfume Spot,explore a collection of captivating fragrances<br>
+designed to match every mood and moment. Let your scent speak before you do.</p>
+<p class="mt-2 mt-md-3 small fs-md-5 text-black">Every fragrance tells a story.Discover a world of luxury scents crafted to match your personality,<br>
+elevate your presence,and leave a lasting impression whereever you go.</p>
+  </div>
+  </div>
+  </div>
+</section>
+
+<!-- 🔹 More Products -->
+<div class="container mt-4">
+  <div class="row g-4">
+
+    <div class="col-lg-3 col-md-6">
+      <div class="card product-card">
+        <img src="https://images.unsplash.com/photo-1733660227169-02694a3282f0?q=80&w=327&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" loading="eager">
+        <div class="card-body text-center">
+          <h5>Luxury Essence</h5>
+          <span><b>$64.00</b></span>
+        </div>
+        <div class="cart-btn">
+           <button class="btn btn-dark mb-3 ms-auto d-flex">
+          <span>Add to Cart</span>
+         </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+      <div class="card product-card">
+        <img src="https://images.pexels.com/photos/16239693/pexels-photo-16239693.jpeg" loading="eager">
+        <div class="card-body text-center">
+          <h5>Pure Drops</h5>
+          <span><b>$24.00</b></span>
+        </div>
+        <div class="cart-btn">
+           <button class="btn btn-dark mb-3 ms-auto d-flex">
+          <span>Add to Cart</span>
+         </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+      <div class="card product-card">
+        <img src="https://images.pexels.com/photos/11383178/pexels-photo-11383178.jpeg" loading="eager">
+        <div class="card-body text-center">
+          <h5>Royal Essence</h5>
+          <span><b>$70.00</b></span>
+        </div>
+        <div class="cart-btn">
+           <button class="btn btn-dark mb-3 ms-auto d-flex">
+          <span>Add to Cart</span>
+         </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+      <div class="card product-card">
+        <img src="https://images.pexels.com/photos/13224266/pexels-photo-13224266.jpeg" loading="eager">
+        <div class="card-body text-center">
+          <h5>Crimson Mirage</h5>
+          <span><b>$84.00</b></span>
+        </div>
+        <div class="cart-btn">
+           <button class="btn btn-dark mb-3 ms-auto d-flex">
+          <span>Add to Cart</span>
+         </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
